@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comunidade | ClimaAlerta</title>
+  <link rel="stylesheet" href="../styles/style.css" />
+</head>
+<body>
+<header class="topo"><nav class="menu container"><a href="../index.html" class="logo">Clima<span>Alerta</span></a><button class="menu-btn" id="menuBtn">☰</button><ul class="links" id="menuLinks"><li><a href="../index.html">Início</a></li><li><a href="problema.html">Problema</a></li><li><a href="solucao.html">Solução</a></li><li><a href="beneficios.html">Benefícios</a></li><li><a href="ods13.html">ODS 13</a></li><li><a href="comunidade.html">Comunidade</a></li></ul></nav></header>
+<main class="container pagina">
+  <section class="titulo-pagina">
+    <p class="tag">Participação comunitária</p>
+    <h1>Relate uma situação de risco climático</h1>
+    <p>Esta área simula um canal em que moradores poderiam informar sua região e registrar riscos climáticos percebidos na comunidade.</p>
+  </section>
+
+  <section class="conteudo-duplo">
+    <form class="formulario-relato" id="formRelato">
+      <label for="regiao">Região ou bairro</label>
+      <input type="text" id="regiao" placeholder="Ex.: bairro, comunidade ou rua principal" required />
+
+      <label for="riscoRelato">Tipo de risco</label>
+      <select id="riscoRelato" required>
+        <option value="Chuva intensa">Chuva intensa</option>
+        <option value="Onda de calor">Onda de calor</option>
+        <option value="Seca">Seca</option>
+        <option value="Enchente">Enchente</option>
+        <option value="Deslizamento">Deslizamento</option>
+      </select>
+
+      <label for="descricao">Descrição do problema</label>
+      <textarea id="descricao" rows="5" placeholder="Descreva brevemente o que está acontecendo ou o risco observado." required></textarea>
+
+      <button class="btn" type="submit">Enviar relato simulado</button>
+    </form>
+
+    <aside class="caixa-destaque painel-relato">
+      <h2>Relato recebido</h2>
+      <p id="retornoRelato">Preencha o formulário para visualizar a simulação do registro.</p>
+      <img class="imagem-card" src="../assets/imagens/hero-clima.svg" alt="Comunidade enviando informações climáticas" />
+    </aside>
+  </section>
+
+  <section class="cards-section">
+    <h2>Por que a participação da comunidade importa?</h2>
+    <div class="cards">
+      <article class="card"><span>📍</span><h3>Informação local</h3><p>Moradores conhecem melhor os pontos de alagamento, encostas e áreas mais vulneráveis.</p></article>
+      <article class="card"><span>⚠️</span><h3>Resposta mais rápida</h3><p>Relatos ajudam a identificar riscos com antecedência e melhoram a prevenção.</p></article>
+      <article class="card"><span>🤝</span><h3>Colaboração</h3><p>A comunidade pode se organizar para compartilhar cuidados, rotas seguras e orientações.</p></article>
+    </div>
+  </section>
+</main>
+<footer><p>Projeto AV1 — ODS 13</p></footer>
+<script src="../scripts/script.js"></script>
+</body>
+</html>

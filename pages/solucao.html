@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solução | ClimaAlerta</title>
+  <link rel="stylesheet" href="../styles/style.css" />
+</head>
+<body>
+<header class="topo"><nav class="menu container"><a href="../index.html" class="logo">Clima<span>Alerta</span></a><button class="menu-btn" id="menuBtn">☰</button><ul class="links" id="menuLinks"><li><a href="../index.html">Início</a></li><li><a href="problema.html">Problema</a></li><li><a href="solucao.html">Solução</a></li><li><a href="beneficios.html">Benefícios</a></li><li><a href="ods13.html">ODS 13</a></li><li><a href="comunidade.html">Comunidade</a></li></ul></nav></header>
+<main class="container pagina">
+  <section class="titulo-pagina">
+    <p class="tag">Nossa proposta</p>
+    <h1>Uma plataforma educativa, visual e acessível</h1>
+    <p>A solução simula uma plataforma de monitoramento climático e prevenção de desastres naturais, com foco na conscientização e na adaptação das comunidades.</p>
+  </section>
+
+  <section class="cards">
+    <article class="card"><img class="imagem-card" src="../assets/imagens/hero-clima.svg" alt="Mapa e monitoramento climático" /><span>📍</span><h3>Mapa de risco</h3><p>Representação visual de áreas com maior possibilidade de eventos extremos.</p></article>
+    <article class="card"><img class="imagem-card" src="../assets/imagens/enchente.svg" alt="Alerta preventivo de enchente" /><span>🔔</span><h3>Alertas preventivos</h3><p>Mensagens simuladas com orientações sobre chuvas, calor, seca e enchentes.</p></article>
+    <article class="card"><img class="imagem-card" src="../assets/imagens/ods13-banner.svg" alt="Educação ambiental sobre ODS 13" /><span>📚</span><h3>Educação ambiental</h3><p>Conteúdos simples sobre mudanças climáticas, prevenção e sustentabilidade.</p></article>
+    <article class="card"><img class="imagem-card" src="../assets/imagens/saude.svg" alt="Comunidade protegida e saúde pública" /><span>🤝</span><h3>Participação comunitária</h3><p>Espaço para incentivar colaboração entre moradores e ações locais.</p></article>
+  </section>
+
+  <section class="simulador simulador-avancado">
+    <p class="tag">Interação educativa</p>
+    <h2>Simulador de Alerta Climático</h2>
+    <p>Escolha uma situação de risco para receber uma orientação preventiva simples e direta.</p>
+    <div class="controle-alerta">
+      <select id="tipoRisco" aria-label="Escolha o tipo de risco climático">
+        <option value="chuva">Chuva intensa</option>
+        <option value="calor">Onda de calor</option>
+        <option value="seca">Seca</option>
+        <option value="enchente">Enchente</option>
+      </select>
+      <button class="btn" id="alertaBtn">Ver orientação</button>
+    </div>
+    <div id="mensagemAlerta" class="resultado-alerta">
+      <strong>Selecione um risco e clique no botão.</strong>
+      <p>A orientação aparecerá aqui.</p>
+    </div>
+  </section>
+
+  <section class="cards-section">
+    <h2>Níveis de risco</h2>
+    <p>Os níveis ajudam o visitante a entender a gravidade de cada alerta e a agir com mais rapidez.</p>
+    <div class="niveis-risco">
+      <article class="nivel verde"><strong>Verde</strong><h3>Risco baixo</h3><p>Situação estável. Continue acompanhando informações climáticas.</p></article>
+      <article class="nivel amarelo"><strong>Amarelo</strong><h3>Atenção</h3><p>Possibilidade de mudança no clima. Revise cuidados básicos.</p></article>
+      <article class="nivel laranja"><strong>Laranja</strong><h3>Risco alto</h3><p>Evento perigoso pode acontecer. Evite áreas vulneráveis.</p></article>
+      <article class="nivel vermelho"><strong>Vermelho</strong><h3>Emergência</h3><p>Procure local seguro e siga orientações oficiais da Defesa Civil.</p></article>
+    </div>
+  </section>
+
+  <section class="cards-section">
+    <h2>O que fazer em caso de risco?</h2>
+    <div class="cards acoes-grid">
+      <article class="card"><img class="imagem-card" src="../assets/imagens/enchente.svg" alt="Preparação antes de enchente" /><span>🏠</span><h3>Antes da enchente</h3><p>Separe documentos, proteja objetos importantes, evite jogar lixo nas ruas e acompanhe os avisos de chuva.</p></article>
+      <article class="card"><img class="imagem-card" src="../assets/imagens/enchente.svg" alt="Cuidados durante enchente" /><span>🚧</span><h3>Durante a enchente</h3><p>Não atravesse áreas alagadas, desligue a energia se houver risco e procure um local alto e seguro.</p></article>
+      <article class="card"><img class="imagem-card" src="../assets/imagens/calor.svg" alt="Cuidados em onda de calor" /><span>☀️</span><h3>Em dias de calor extremo</h3><p>Beba água, evite exposição ao sol nos horários mais quentes e dê atenção a crianças e idosos.</p></article>
+      <article class="card"><img class="imagem-card" src="../assets/imagens/seca.svg" alt="Cuidados em períodos de seca" /><span>💧</span><h3>Em períodos de seca</h3><p>Economize água, reutilize quando possível e evite desperdícios em atividades domésticas.</p></article>
+    </div>
+  </section>
+</main>
+<footer><p>Projeto AV1 — ODS 13</p></footer>
+<script src="../scripts/script.js"></script>
+</body>
+</html>
